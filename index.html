@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>三棱锥截面可视化</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html, body { width: 100%; height: 100%; overflow: hidden; background: #1a1a2e; }
+    #container { width: 100%; height: 100%; }
+    .section-type-label {
+      color: #fff;
+      font-family: 'Microsoft YaHei', sans-serif;
+      font-size: 16px;
+      padding: 4px 10px;
+      background: rgba(0,0,0,0.6);
+      border-radius: 4px;
+      pointer-events: none;
+      white-space: nowrap;
+      user-select: none;
+    }
+    .vertex-label {
+      color: #ffe066;
+      font-family: 'Microsoft YaHei', monospace;
+      font-size: 13px;
+      padding: 2px 6px;
+      background: rgba(0,0,0,0.5);
+      border-radius: 3px;
+      pointer-events: none;
+      white-space: nowrap;
+      user-select: none;
+    }
+    .edge-label {
+      color: #7dffb3;
+      font-family: 'Microsoft YaHei', monospace;
+      font-size: 12px;
+      padding: 1px 5px;
+      background: rgba(0,0,0,0.45);
+      border-radius: 3px;
+      pointer-events: none;
+      white-space: nowrap;
+      user-select: none;
+    }
+    #export-toast {
+      position: fixed;
+      bottom: 24px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: #16213e;
+      color: #e0e0e0;
+      font-family: 'Microsoft YaHei', sans-serif;
+      font-size: 14px;
+      padding: 10px 24px;
+      border-radius: 8px;
+      border: 1px solid #0f3460;
+      display: none;
+      z-index: 999;
+    }
+  </style>
+</head>
+<body>
+  <div id="container"></div>
+  <div id="export-toast"></div>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
